@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Visitor Counter</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1 class="title">Visitor Count</h1>
+
+    <div class="count" aria-live="polite"><%= count %></div>
+
+    <p class="quote">“<%= quote %>”</p>
+
+    <div class="actions">
+      <form method="POST" action="/reset">
+        <button class="btn btn-reset" type="submit">Reset</button>
+      </form>
+
+      <form method="POST" action="/repeat">
+        <button class="btn btn-repeat" type="submit">Repeat</button>
+      </form>
+    </div>
+
+    <small class="hint">Reload normally to get a new quote and increment the counter.</small>
+  </main>
+</body>
+</html>
