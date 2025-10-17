@@ -1,4 +1,4 @@
-/* Simple, clean styling — content is bigger and centered */
+
 :root{
   --bg1: #f6fafc;
   --bg2: #eef4fb;
@@ -39,7 +39,7 @@ body{
 
 .count{
   margin:18px 0 8px;
-  font-size:64px; /* make it big */
+  font-size:64px; 
   font-weight:800;
   color: #0f172a;
   line-height:1;
@@ -47,7 +47,7 @@ body{
 
 .quote{
   margin:12px 0 18px;
-  font-size:28px; /* large quote text */
+  font-size:28px; 
   color:#1f2937;
   font-style:italic;
   opacity:0.95;
@@ -96,7 +96,7 @@ body{
   font-size:14px;
 }
 
-/* Responsive adjustments */
+
 @media (max-width:600px){
   .count{ font-size:48px; }
   .quote{ font-size:20px; padding:0 6px; }
